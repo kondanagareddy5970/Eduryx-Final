@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "outputDirectory": "client",
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api"
+    }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
+}

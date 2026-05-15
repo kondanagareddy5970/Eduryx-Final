@@ -1,0 +1,11 @@
+.vercel
+
+# Backend
+server/node_modules/
+server/.env
+node_modules/
+.env
+
+# macOS
+.DS_Store
+**/.DS_Store
