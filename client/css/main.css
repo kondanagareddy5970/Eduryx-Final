@@ -266,8 +266,8 @@
 
     .nav-links a {
       font-size: 13px;
-      font-weight: 500;
-      color: var(--grey);
+      font-weight: 600;
+      color: #404854;
       text-decoration: none;
       padding: 6px 11px;
       border-radius: var(--r-md);
@@ -576,9 +576,9 @@
     }
 
     .h-file {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 600;
-      color: var(--grey);
+      color: #404854;
       margin-left: 4px;
     }
 
@@ -727,8 +727,8 @@
     }
 
     .fl-sub {
-      font-size: 11px;
-      color: var(--grey);
+      font-size: 12px;
+      color: #404854;
       margin-top: 2px;
     }
 
@@ -753,12 +753,12 @@
     }
 
     .fl-tag {
-      font-size: 10px;
+      font-size: 11px;
       font-weight: 600;
       background: var(--g50);
       border: 1px solid var(--g100);
-      color: var(--grey);
-      padding: 2px 7px;
+      color: #0A1423;
+      padding: 3px 8px;
       border-radius: var(--r-pill);
     }
 
@@ -820,9 +820,9 @@
     }
 
     .stat-label {
-      font-size: 12px;
-      font-weight: 600;
-      color: #404854;
+      font-size: 13px;
+      font-weight: 700;
+      color: #0A1423;
     }
 
     /* ════ TOOLS & TECHNOLOGIES ══════════════════════════ */
@@ -959,7 +959,7 @@
 
     .problem-card p {
       font-size: 13px;
-      color: var(--grey);
+      color: #404854;
       line-height: 1.5;
     }
 
@@ -1127,7 +1127,7 @@
 
     .bento-card p {
       font-size: 13px;
-      color: var(--grey);
+      color: #404854;
       line-height: 1.5;
       margin-top: 4px;
     }
@@ -1221,7 +1221,7 @@
 
     .build-card p {
       font-size: 13px;
-      color: var(--grey);
+      color: #404854;
       line-height: 1.6;
       margin-bottom: 14px;
     }
@@ -1326,9 +1326,9 @@
     }
 
     .why-num {
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
-      color: var(--grey);
+      color: #0A1423;
       letter-spacing: .1em;
       margin-bottom: 12px;
       display: flex;
@@ -1354,7 +1354,7 @@
 
     .why-card p {
       font-size: 13px;
-      color: var(--grey);
+      color: #404854;
       line-height: 1.65;
     }
 
@@ -1426,7 +1426,7 @@
 
     .instructor-role {
       font-size: 14px;
-      color: var(--grey);
+      color: #404854;
       margin-bottom: 18px;
       line-height: 1.55;
     }
@@ -1541,7 +1541,7 @@
 
     .price-desc {
       font-size: 13px;
-      color: rgba(255, 255, 255, .45);
+      color: rgba(255, 255, 255, .65);
       margin-bottom: 20px;
       line-height: 1.5;
     }
@@ -1581,7 +1581,7 @@
 
     .price-includes {
       font-size: 13px;
-      color: rgba(255, 255, 255, .45);
+      color: rgba(255, 255, 255, .65);
       margin-bottom: 4px;
     }
 
@@ -1600,7 +1600,7 @@
 
     .price-list li {
       font-size: 13px;
-      color: rgba(255, 255, 255, .6);
+      color: rgba(255, 255, 255, .75);
       display: flex;
       align-items: center;
       gap: 8px;
@@ -1711,7 +1711,7 @@
 
     .enroll-left p {
       font-size: 14px;
-      color: var(--grey);
+      color: #404854;
       line-height: 1.65;
       margin-bottom: 24px;
     }
@@ -1755,7 +1755,7 @@
 
     .enroll-form .form-sub {
       font-size: 13px;
-      color: var(--grey);
+      color: #404854;
       margin-bottom: 24px;
     }
 
@@ -1873,7 +1873,7 @@
 
     .form-success p {
       font-size: 14px;
-      color: var(--grey);
+      color: #404854;
     }
 
     /* ════ FOOTER ════════════════════════════════════════════ */
